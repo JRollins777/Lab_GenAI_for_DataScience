@@ -1,0 +1,10 @@
+session_id,page_views,duration,device_type
+S101,1,60,mobile
+S102,1,-30,desktop
+S102,1,45,desktop
+S103,0,20,tablet
+S104,1,,mobile
+S105,abc,30,desktop
+S106,1,25,mobile
+S107,2,-10,mobile
+S108,,40,tablet
